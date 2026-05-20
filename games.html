@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>미니게임 | 장용민 프리미엄 개인 홈페이지</title>
+  <meta name="description" content="장용민 홈페이지에서 제공하는 미니게임 모음">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Animated Background Blobs -->
+  <div class="bg-blobs">
+    <div class="bg-blob blob-1"></div>
+    <div class="bg-blob blob-2"></div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar glass">
+    <a href="index.html" class="logo">Yongmin Jang</a>
+    <div class="nav-links">
+      <a href="index.html">홈</a>
+      <a href="gallery.html">갤러리</a>
+      <a href="games.html" class="active">미니게임</a>
+    </div>
+  </nav>
+
+  <main style="padding-top: 120px; min-height: 80vh;">
+    <section class="section">
+      <h1 class="section-title reveal" style="margin-bottom: 1rem;">미니게임 🎮</h1>
+      <p class="reveal" style="text-align: center; color: var(--color-text-muted); margin-bottom: 4rem;">가볍게 즐길 수 있는 HTML 기반 미니게임들입니다.</p>
+      
+      <div class="about-grid">
+        <!-- 메모리 게임 카드 -->
+        <a href="memory-game.html" class="about-card glass reveal" style="transition-delay: 0.1s; text-decoration: none;">
+          <div class="about-icon" style="background: linear-gradient(135deg, #10b981, #34d399); font-size: 32px;">
+            🍓
+          </div>
+          <h3 style="color: var(--color-text);">과일 짝 맞추기</h3>
+          <p>뒤집혀 있는 과일 카드들의 위치를 기억하고, 두 장씩 짝을 맞춰 모든 카드를 찾아보세요!</p>
+          <span style="display: inline-block; margin-top: 15px; color: var(--color-primary); font-weight: 500;">게임 하러가기 &rarr;</span>
+        </a>
+        
+        <!-- 벽돌 부수기 카드 -->
+        <a href="brick-breaker.html" class="about-card glass reveal" style="transition-delay: 0.2s; text-decoration: none;">
+          <div class="about-icon" style="background: linear-gradient(135deg, #e94560, #ff5775); font-size: 32px;">
+            🧱
+          </div>
+          <h3 style="color: var(--color-text);">벽돌 부수기</h3>
+          <p>패들을 조종하여 공을 튕겨내고 모든 벽돌을 부숴보세요. 고전 아케이드의 향수를 느껴보세요!</p>
+          <span style="display: inline-block; margin-top: 15px; color: var(--color-primary); font-weight: 500;">게임 하러가기 &rarr;</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content reveal">
+      <h2>장용민</h2>
+      <a href="mailto:sungjinro@sungjinro.com" class="contact-link">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+        sungjinro@sungjinro.com
+      </a>
+      <p style="margin-top: 1.5rem; color: var(--color-text-muted); font-size: 0.9rem;">
+        &copy; 2026 장용민. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
