@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>갤러리 | 장용민 프리미엄 개인 홈페이지</title>
+  <meta name="description" content="장용민의 설비 제작 및 현장 사진 갤러리">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Animated Background Blobs -->
+  <div class="bg-blobs">
+    <div class="bg-blob blob-1"></div>
+    <div class="bg-blob blob-2"></div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar glass">
+    <a href="index.html" class="logo">Yongmin Jang</a>
+    <div class="nav-links">
+      <a href="index.html">홈</a>
+      <a href="gallery.html" class="active">갤러리</a>
+    </div>
+  </nav>
+
+  <main style="padding-top: 120px; min-height: 80vh;">
+    <section class="section">
+      <h1 class="section-title reveal" style="margin-bottom: 1rem;">갤러리</h1>
+      <p class="reveal" style="text-align: center; color: var(--color-text-muted); margin-bottom: 4rem;">현장의 기록과 작업 결과물</p>
+      
+      <div class="gallery-grid">
+        <div class="gallery-item reveal" style="transition-delay: 0.1s;">
+          <img src="내사진/KakaoTalk_20260519_191101851.jpg" alt="현장 사진 1">
+          <div class="gallery-overlay">
+            <h3>현장 기록</h3>
+            <p>설비 점검 및 제작</p>
+          </div>
+        </div>
+        
+        <div class="gallery-item reveal" style="transition-delay: 0.2s;">
+          <img src="내사진/KakaoTalk_20260519_191117253.jpg" alt="현장 사진 2">
+          <div class="gallery-overlay">
+            <h3>정밀 설계</h3>
+            <p>정확성을 위한 검측 과정</p>
+          </div>
+        </div>
+
+        <div class="gallery-item reveal" style="transition-delay: 0.3s;">
+          <img src="내사진/KakaoTalk_20260519_191150628.jpg" alt="현장 사진 3">
+          <div class="gallery-overlay">
+            <h3>설비 유지보수</h3>
+            <p>안전하고 효율적인 운영을 위한 관리</p>
+          </div>
+        </div>
+
+        <div class="gallery-item reveal" style="transition-delay: 0.4s;">
+          <img src="내사진/myphoto.jpg" alt="프로필 또는 대표 사진">
+          <div class="gallery-overlay">
+            <h3>프로필</h3>
+            <p>최선을 다하는 장용민</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox">
+    <div class="lightbox-close">&times;</div>
+    <img class="lightbox-content" src="" alt="확대된 이미지">
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content reveal">
+      <h2>장용민</h2>
+      <a href="mailto:sungjinro@sungjinro.com" class="contact-link">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+        sungjinro@sungjinro.com
+      </a>
+      <p style="margin-top: 1.5rem; color: var(--color-text-muted); font-size: 0.9rem;">
+        &copy; 2026 장용민. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
